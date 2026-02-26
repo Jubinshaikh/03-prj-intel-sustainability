@@ -1,9 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
+  <!-- Bootstrap stylesheet (starts in LTR mode) -->
+ <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+/>
+  <!-- Bootstrap Icons for section iconography -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -11,11 +21,20 @@
 </head>
 <body>
 
+  <!-- Language direction controls (LTR / RTL) -->
+  <div class="container py-3">
+    <div class="d-flex justify-content-center align-items-center flex-wrap gap-2" role="group" aria-label="Text direction controls">
+      <span class="direction-label">Layout direction:</span>
+      <button type="button" id="ltrBtn" class="btn btn-outline-primary btn-sm">LTR</button>
+      <button type="button" id="rtlBtn" class="btn btn-outline-primary btn-sm">RTL</button>
+    </div>
+  </div>
+
   <!-- Header / Hero Section -->
   <header>
     <div>
       <!-- Ask Copilot to teach you about `.svg`. 🙂 You'll need to resize the logo with CSS. -->
-      <img src="img/intel-header-logo.svg" alt="Intel Logo" />
+      <img src="img/intel-header-logo.svg" alt="Intel corporate logo" />
       <!-- Main Heading -->
       <h1>
         Sustainability Through the Ages
@@ -31,13 +50,14 @@
   </header>
 
   <!-- Timeline Cards Section -->
-  <section>
+  <h2 id="timeline-title" class="visually-hidden">Intel Sustainability Timeline</h2>
+  <section class="timeline-section" aria-labelledby="timeline-title">
 
     <!-- Card 1: 1968 -->
-    <div>
+    <div tabindex="0">
       <h2>1968</h2>
       <h3>Intel Founded</h3>
-      <img src="img/0.jpg" alt="Intel founded in 1968" />
+      <img src="img/0.jpg" alt="Founding era image representing Intel's start in 1968" />
       <p>
         Robert Noyce and Gordon Moore rename the newly formed company 
         NM Electronics to Intel Corporation, laying the foundation for 
@@ -46,10 +66,10 @@
     </div>
 
     <!-- Card 2: 1971 -->
-    <div>
+    <div tabindex="0">
       <h2>1971</h2>
       <h3>First Microprocessor</h3>
-      <img src="img/2.jpg" alt="Intel 4004 microprocessor in 1971" />
+      <img src="img/2.jpg" alt="Intel 4004, the first commercial microprocessor, introduced in 1971" />
       <p>
         Intel debuts the 4004, the world's first commercial microprocessor, 
         igniting the microprocessor revolution and propelling the future 
@@ -58,10 +78,10 @@
     </div>
 
     <!-- Card 3: 1978 -->
-    <div>
+    <div tabindex="0">
       <h2>1978</h2>
       <h3>8086 Processor</h3>
-      <img src="img/3.jpg" alt="Intel 8086 processor in 1978" />
+      <img src="img/3.jpg" alt="Intel 8086 processor launch in 1978" />
       <p>
         Launch of the 8086 processor, establishing the x86 architecture 
         that drives countless PCs and servers in the modern era.
@@ -69,10 +89,10 @@
     </div>
 
     <!-- Card 4: 1985 -->
-    <div>
+    <div tabindex="0">
       <h2>1985</h2>
       <h3>386 Processor</h3>
-      <img src="img/4.jpg" alt="Intel 386 processor in 1985" />
+      <img src="img/4.jpg" alt="Intel 386 processor introduction in 1985" />
       <p>
         Intel introduces the 386 processor with 32-bit architecture, 
         ushering in a new era of performance and multitasking for 
@@ -81,10 +101,10 @@
     </div>
 
     <!-- Card 5: 2006 -->
-    <div>
+    <div tabindex="0">
       <h2>2006</h2>
       <h3>Peak GHG Emissions</h3>
-      <img src="img/5.png" alt="Peak greenhouse gas emissions in 2006" />
+      <img src="img/5.png" alt="Graphic for Intel's peak operational greenhouse gas emissions in 2006" />
       <p>
         This year marks Intel's highest annual greenhouse gas emissions 
         for operations. Over subsequent years, Intel invests heavily in 
@@ -94,10 +114,10 @@
     </div>
 
     <!-- Card 6: 2020 -->
-    <div>
+    <div tabindex="0">
       <h2>2020</h2>
       <h3>RISE Strategy</h3>
-      <img src="img/6.png" alt="Intel RISE strategy announced in 2020" />
+      <img src="img/6.png" alt="Illustration of Intel's RISE strategy and 2030 goals announced in 2020" />
       <p>
         Intel launches its RISE (Responsible, Inclusive, Sustainable, 
         Enabling) strategy and 2030 goals, aiming to drive industry-wide 
@@ -106,10 +126,10 @@
     </div>
 
     <!-- Card 7: 2022 -->
-    <div>
+    <div tabindex="0">
       <h2>2022</h2>
       <h3>Net-Zero By 2040</h3>
-      <img src="img/7.png" alt="Net-zero by 2040 commitment in 2022" />
+      <img src="img/7.png" alt="Intel commitment announcement for net-zero Scope 1 and 2 emissions by 2040" />
       <p>
         Intel announces its commitment to achieve net-zero greenhouse 
         gas emissions (Scope 1 and 2) across its global operations 
@@ -118,10 +138,10 @@
     </div>
 
     <!-- Card 8: 2023 -->
-    <div>
+    <div tabindex="0">
       <h2>2023</h2>
       <h3>Renewable Electricity</h3>
-      <img src="img/8.png" alt="99 percent renewable electricity in 2023" />
+      <img src="img/8.png" alt="Milestone showing 99 percent renewable electricity usage in 2023" />
       <p>
         The company achieves 99% renewable electricity usage worldwide, 
         helping to drastically lower carbon emissions and driving progress 
@@ -130,10 +150,10 @@
     </div>
 
     <!-- Card 9: 2024 -->
-    <div>
+    <div tabindex="0">
       <h2>2024</h2>
       <h3>Sustainability Summit</h3>
-      <img src="img/9.png" alt="Intel Sustainability Summit in 2024" />
+      <img src="img/9.png" alt="Intel Sustainability Summit event in 2024" />
       <p>
         Intel hosts its first Sustainability Summit, uniting suppliers, 
         government officials, and industry leaders to collaborate on 
@@ -141,6 +161,255 @@
       </p>
     </div>
   </section>
+
+  <!-- New section: Intel sustainability highlights (Bootstrap grid) -->
+  <section class="intel-highlights py-5" aria-labelledby="highlights-title">
+    <div class="container">
+      <h2 id="highlights-title" class="text-center mb-4">Sustainability Focus Areas</h2>
+
+      <!-- 3-column responsive layout: lg=3 in one row, md=2/1, sm=stack -->
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="highlight-card h-100 p-4 rounded-3">
+            <i class="bi bi-lightning-charge-fill highlight-icon" aria-hidden="true"></i>
+            <h3 class="h5 mt-3">Clean Energy Progress</h3>
+            <p>
+              Intel continues increasing renewable electricity use across global operations
+              to reduce emissions and support long-term climate goals.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="highlight-card h-100 p-4 rounded-3">
+            <i class="bi bi-droplet-half highlight-icon" aria-hidden="true"></i>
+            <h3 class="h5 mt-3">Water Stewardship</h3>
+            <p>
+              Through conservation and restoration programs, Intel helps protect local water
+              resources while improving manufacturing efficiency.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="highlight-card h-100 p-4 rounded-3">
+            <i class="bi bi-recycle highlight-icon" aria-hidden="true"></i>
+            <h3 class="h5 mt-3">Waste Reduction</h3>
+            <p>
+              Intel advances circular practices that keep materials in use longer and reduce
+              waste sent to landfills from operations.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter subscription section -->
+  <section class="newsletter-section py-5" aria-labelledby="newsletter-title">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <div class="newsletter-card p-4 p-md-5 rounded-3">
+            <h2 id="newsletter-title" class="mb-3">Subscribe for Sustainability Updates</h2>
+            <p id="newsletter-intro" class="mb-4">
+              Get occasional updates about Intel sustainability milestones, events, and reports.
+            </p>
+
+            <form class="row g-3" aria-describedby="newsletter-intro newsletter-privacy">
+              <div class="col-12 col-md-6">
+                <label for="subscriberName" class="form-label">Name (optional)</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="subscriberName"
+                  name="subscriberName"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="subscriberEmail" class="form-label">Email address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="subscriberEmail"
+                  name="subscriberEmail"
+                  placeholder="name@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-help"
+                />
+                <div id="email-help" class="form-text">
+                  Please enter a valid email address. This field is required.
+                </div>
+              </div>
+
+              <div class="col-12 d-grid d-sm-flex justify-content-sm-start">
+                <button type="submit" class="btn btn-primary px-4">Subscribe</button>
+              </div>
+            </form>
+
+            <p id="newsletter-privacy" class="small mb-0 mt-3">
+              Privacy note: We use your information only to send sustainability newsletter updates.
+              You can unsubscribe at any time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LevelUp B: Bootstrap interactive component (FAQ accordion) -->
+  <section class="faq-section py-5" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-9">
+          <h2 id="faq-title" class="text-center mb-4">Sustainability FAQ</h2>
+
+          <!-- Bootstrap accordion works in both LTR and RTL using the active Bootstrap build -->
+          <div class="accordion" id="sustainabilityFaq">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faq-heading-one">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-collapse-one"
+                  aria-expanded="true"
+                  aria-controls="faq-collapse-one"
+                >
+                  What does Intel’s net-zero commitment include?
+                </button>
+              </h3>
+              <div
+                id="faq-collapse-one"
+                class="accordion-collapse collapse show"
+                aria-labelledby="faq-heading-one"
+                data-bs-parent="#sustainabilityFaq"
+              >
+                <div class="accordion-body">
+                  Intel’s commitment includes reducing Scope 1 and Scope 2 greenhouse gas
+                  emissions across global operations and supporting long-term decarbonization.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faq-heading-two">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-collapse-two"
+                  aria-expanded="false"
+                  aria-controls="faq-collapse-two"
+                >
+                  Why is renewable electricity important?
+                </button>
+              </h3>
+              <div
+                id="faq-collapse-two"
+                class="accordion-collapse collapse"
+                aria-labelledby="faq-heading-two"
+                data-bs-parent="#sustainabilityFaq"
+              >
+                <div class="accordion-body">
+                  Using renewable electricity helps reduce operational carbon emissions and
+                  supports cleaner energy systems in the regions where Intel operates.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="faq-heading-three">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq-collapse-three"
+                  aria-expanded="false"
+                  aria-controls="faq-collapse-three"
+                >
+                  How does Intel approach water and waste stewardship?
+                </button>
+              </h3>
+              <div
+                id="faq-collapse-three"
+                class="accordion-collapse collapse"
+                aria-labelledby="faq-heading-three"
+                data-bs-parent="#sustainabilityFaq"
+              >
+                <div class="accordion-body">
+                  Intel advances water conservation, restoration, and circular waste practices
+                  to reduce environmental impact while improving operational efficiency.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <p>Scroll to view timeline | Hover over cards to learn more!</p>
+
+  <!-- Footer -->
+  <footer class="site-footer py-4" aria-label="Site footer">
+    <div class="container">
+      <p class="mb-3 text-center">© 2026 Intel Corporation. All rights reserved.</p>
+      <nav aria-label="Footer links">
+        <div class="footer-links d-flex justify-content-center flex-wrap gap-3">
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Terms of Use</a>
+          <a href="#" class="footer-link">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript bundle enables interactive components (accordion, modal, etc.) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+  const RTL_LANG_CODES = ["ar", "he", "fa", "ur", "ps", "dv", "ku", "yi", "ug"];
+
+  function getBaseLang(tag) {
+    if (!tag) return "";
+    return tag.trim().toLowerCase().split("-")[0];
+  }
+
+  function setDir(dir) {
+    document.documentElement.setAttribute("dir", dir);
+    localStorage.setItem("pageDirection", dir);
+    document.getElementById("ltrBtn")?.classList.toggle("active", dir === "ltr");
+    document.getElementById("rtlBtn")?.classList.toggle("active", dir === "rtl");
+  }
+
+  function syncDirFromLang() {
+    const lang = document.documentElement.getAttribute("lang") || "";
+    const base = getBaseLang(lang);
+    setDir(RTL_LANG_CODES.includes(base) ? "rtl" : "ltr");
+  }
+
+  // Restore saved direction first (fast)
+  const saved = localStorage.getItem("pageDirection");
+  if (saved === "rtl" || saved === "ltr") setDir(saved);
+
+  // Buttons
+  document.getElementById("ltrBtn")?.addEventListener("click", () => setDir("ltr"));
+  document.getElementById("rtlBtn")?.addEventListener("click", () => setDir("rtl"));
+
+  // Watch ONLY for language changes
+  const obs = new MutationObserver(() => syncDirFromLang());
+  obs.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+
+  // Sync once on load (for Google Translate)
+  syncDirFromLang();
+</script>
 </body>
 </html>

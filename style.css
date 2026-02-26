@@ -6,6 +6,22 @@ body {
 	background-color: #e8f3ff;
 }
 
+/* Clear keyboard focus styles for interactive elements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+.timeline-section div:focus-visible {
+	outline: 3px solid #ffcb05;
+	outline-offset: 3px;
+}
+
+/* Direction switcher bar above the header */
+.direction-label {
+	font-size: 14px;
+	font-weight: 600;
+	color: #003c6b;
+}
+
 /* Header area */
 header {
 	padding: 40px 20px;
@@ -53,7 +69,7 @@ header p {
 }
 
 /* Timeline section: cards are arranged in one horizontal row */
-section {
+.timeline-section {
 	display: flex;
 	gap: 20px;
 	padding: 24px 20px;
@@ -63,7 +79,7 @@ section {
 }
 
 /* Each timeline card */
-section div {
+.timeline-section div {
 	background-color: #ffffff;
 	border-radius: 10px;
 	padding: 16px;
@@ -75,13 +91,19 @@ section div {
 	transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-section div:hover {
+.timeline-section div:hover {
+	transform: translateY(-6px) scale(1.01);
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+.timeline-section div:focus,
+.timeline-section div:focus-visible {
 	transform: translateY(-6px) scale(1.01);
 	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
 }
 
 /* Card image styling */
-section div img {
+.timeline-section div img {
 	width: 100%;
 	height: auto;
 	object-fit: contain;
@@ -90,7 +112,7 @@ section div img {
 }
 
 /* Card text spacing */
-section div h2 {
+.timeline-section div h2 {
 	margin: 0 0 6px 0;
 	font-size: 22px;
 	font-weight: 700;
@@ -98,14 +120,14 @@ section div h2 {
 	color: #0068b5;
 }
 
-section div h3 {
+.timeline-section div h3 {
 	margin: 0;
 	font-size: 16px;
 	font-weight: 600;
 	line-height: 1.25;
 }
 
-section div p {
+.timeline-section div p {
 	margin: 0;
 	padding: 10px;
 	font-size: 14px;
@@ -126,23 +148,104 @@ section div p {
 }
 
 /* Show description when user hovers over a card */
-section div:hover p {
+.timeline-section div:hover p {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+/* Show description for keyboard users when card receives focus */
+.timeline-section div:focus p,
+.timeline-section div:focus-within p {
 	opacity: 1;
 	transform: translateY(0);
 }
 
 /* Responsive layout: on small screens, stack cards vertically */
 @media (max-width: 768px) {
-	section {
+	.timeline-section {
 		flex-direction: column;
 		overflow-x: visible;
 		scroll-snap-type: none;
 	}
 
-	section div {
+	.timeline-section div {
 		flex: 1 1 auto;
 		width: 100%;
 	}
+}
+
+/* New section: Intel-styled sustainability highlights */
+.intel-highlights {
+	background-color: #f4f9ff;
+}
+
+.intel-highlights h2 {
+	color: #004a86;
+	font-weight: 700;
+}
+
+.highlight-card {
+	background-color: #ffffff;
+	border: 1px solid #b9daf5;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.highlight-card h3 {
+	color: #005a9c;
+	font-weight: 700;
+}
+
+.highlight-card p {
+	color: #1f2d3d;
+	line-height: 1.6;
+}
+
+.highlight-icon {
+	font-size: 1.75rem;
+	color: #0068b5;
+}
+
+/* Newsletter subscription section */
+.newsletter-section {
+	background-color: #eaf4ff;
+}
+
+.newsletter-card {
+	background-color: #ffffff;
+	border: 1px solid #b9daf5;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.newsletter-card h2 {
+	color: #004a86;
+	font-weight: 700;
+}
+
+.newsletter-card p {
+	color: #1f2d3d;
+}
+
+/* Footer */
+.site-footer {
+	background-color: #003c6b;
+	color: #ffffff;
+}
+
+.site-footer p {
+	margin: 0;
+	font-size: 14px;
+}
+
+.footer-link {
+	color: #d7ecff;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+	color: #ffffff;
+	text-decoration: underline;
 }
 
 /* Bottom helper text */
